@@ -1,0 +1,12 @@
+{
+  "validUser": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "invalidUser": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "wrong123"
+  },
+  "searchTerm": "pliers",
+  "invalidSearch": "xyz123invalid"
+}
